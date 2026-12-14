@@ -1,0 +1,96 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    font-size: 16px;
+  }
+
+  html[data-text-size='large'] {
+    font-size: 18px;
+  }
+
+  html[data-text-size='xlarge'] {
+    font-size: 20px;
+  }
+
+  body {
+    background-color: #040812;
+    color: #f1f5f9;
+    font-family: 'Plus Jakarta Sans', 'Inter', system-ui, -apple-system, sans-serif;
+    overflow-x: hidden;
+  }
+
+  /* High-visibility keyboard focus ring */
+  *:focus-visible {
+    outline: 2px solid #06f2ff;
+    outline-offset: 2px;
+  }
+}
+
+/* Subtle cyber grid background */
+.cyber-grid-bg {
+  background-image:
+    radial-gradient(circle at 15% 15%, rgba(6, 242, 255, 0.08), transparent 40%),
+    radial-gradient(circle at 85% 20%, rgba(37, 99, 235, 0.12), transparent 42%),
+    radial-gradient(circle at 50% 85%, rgba(14, 165, 233, 0.08), transparent 45%),
+    linear-gradient(to right, rgba(56, 189, 248, 0.04) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(56, 189, 248, 0.04) 1px, transparent 1px);
+  background-size:
+    100% 100%,
+    100% 100%,
+    100% 100%,
+    42px 42px,
+    42px 42px;
+}
+
+/* Glassmorphism surfaces */
+.glass-panel {
+  background: linear-gradient(145deg, rgba(15, 28, 61, 0.72), rgba(7, 13, 30, 0.88));
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
+  border: 1px solid rgba(56, 189, 248, 0.16);
+  box-shadow: 0 10px 35px -10px rgba(2, 6, 23, 0.75);
+}
+
+.glass-card {
+  background: linear-gradient(155deg, rgba(16, 30, 66, 0.65), rgba(6, 12, 27, 0.85));
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border: 1px solid rgba(56, 189, 248, 0.14);
+  transition:
+    transform 0.22s ease,
+    border-color 0.22s ease,
+    box-shadow 0.22s ease,
+    background 0.22s ease;
+}
+
+.glass-card-interactive:hover {
+  transform: translateY(-3px);
+  border-color: rgba(6, 242, 255, 0.42);
+  box-shadow:
+    0 14px 35px -12px rgba(2, 6, 23, 0.85),
+    0 0 24px -6px rgba(6, 242, 255, 0.22);
+}
+
+/* Custom subtle scrollbar */
+::-webkit-scrollbar {
+  width: 9px;
+  height: 9px;
+}
+
+::-webkit-scrollbar-track {
+  background: #050b18;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #162854;
+  border-radius: 9999px;
+  border: 2px solid #050b18;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #0ea5e9;
+}
